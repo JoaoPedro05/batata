@@ -1,18 +1,18 @@
 # Prompt para continuar no Claude Code local
 
-Copie tudo abaixo da linha e cole no Claude Code, aberto na pasta onde você salvou estes arquivos.
+Copie tudo abaixo da linha e cole no Claude Code local.
 
 ---
 
-Estou continuando um trabalho que comecei no Claude Code na nuvem. Os arquivos estão nesta pasta (vieram do meu Google Drive, pasta "Wellhub rodadas - backup Claude"):
+Estou continuando um trabalho que comecei no Claude Code na nuvem. Tudo está no meu Google Drive, na pasta `G:\Meu Drive\Wellhub rodadas - backup Claude\` (na web: https://drive.google.com/drive/folders/14jjlpMalBfa_cEl3due0aCpU9QHt4SSd):
 
 - `Backup_Rodadas_Wellhub.xlsx`: o backup atual, para uma apresentação do banco onde faço estágio.
 - `gera_backup_wellhub.py`: o script que gera esse xlsx. Uso: `python gera_backup_wellhub.py <modelo.xlsx> <saida.xlsx>`.
 - `Investidores por rodada Wellhub.md`: relatório da pesquisa sobre os investidores de cada rodada.
-- `notas/`: as 4 notas de pesquisa por trás do relatório (seed_2014, 2015_2016, 2017_2023, investor_side).
+- `notas\`: as 4 notas de pesquisa por trás do relatório (seed_2014, 2015_2016, 2017_2023, investor_side).
 - `HISTORICO.md`: resumo do que foi decidido na conversa até aqui.
 
-Leia o `HISTORICO.md` e o relatório antes de mexer em qualquer coisa.
+Leia o `HISTORICO.md` e o relatório antes de mexer em qualquer coisa. Trabalhe direto nessa pasta do Drive: para regerar o backup, rode o script com o modelo abaixo e salve a saída na mesma pasta, numa versão nova (ex.: `Backup_Rodadas_Wellhub_v2.xlsx`), sem apagar a anterior.
 
 ## Formato do backup (não mudar)
 
